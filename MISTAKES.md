@@ -38,3 +38,10 @@ Every Sunday: read the "Next time I will" lines and pick the one that keeps comi
 - **Next time I will:** indent comments with the code, and trace one example where the answer is False
   by hand before pressing Run. If only some tests pass, look at what the passing ones have in common.
 - **Redo on:** 2026-12-27 → result:
+
+### 2026-12-21 · Two Sum (Easy) · 09:51 · hints: no
+- **Type:** slip
+- **What went wrong:** I closed brackets in the wrong place twice (`range(len)(nums)`), typed `num` instead of `nums`, and wrote `== target ==` instead of `== target -`. Python treats `a == b == c` as a chained comparison, so it ran without any error.
+- **Key idea:** brute force checks every pair, O(n²). The better approach is a dict from value to index: look up `target - num`.
+- **Next time I will:** read each line back before pressing Run, and close inner brackets first.
+- **Redo on:** 2026-12-27 → result:
